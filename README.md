@@ -21,8 +21,8 @@ A daily interest calculation service for wallet management built with Express.js
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd assesment2
+   git clone https://github.com/Bongo-George/The-Interest-Accumulator.git
+   cd The-Interest-Accumulator
    ```
 
 2. **Install dependencies**
@@ -136,11 +136,6 @@ npm start
 Run tests with coverage:
 ```bash
 npm run test
-```
-
-Run tests in watch mode:
-```bash
-npm run test:watch
 ```
 
 ## Project Structure
